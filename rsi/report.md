@@ -1,40 +1,41 @@
 # 研究雷达抓取报告
 
-方向：Recursive Self-Improvement；生成时间：2026-11-07T07:59:27.799Z；回溯：120 天。
+方向：Recursive Self-Improvement；生成时间：2026-12-10T07:54:31.634Z；回溯：120 天。
 
 | 来源 | 状态 | 抓取数 | 本次命中 | 保留数 |
 |---|---|---:|---:|---:|
-| arXiv · Recursive Self-Improvement | ok | 300 | 280 | 292 |
-| arXiv · Recursive Self-Improvement · 相关方法 | ok | 300 | 210 | 148 |
-| Hugging Face Blog | ok | 899 | 4 | 4 |
-| NVIDIA Developer Blog | ok | 100 | 1 | 1 |
-| NVIDIA Blog | ok | 18 | 1 | 3 |
+| arXiv · Recursive Self-Improvement | ok | 300 | 284 | 284 |
+| arXiv · Recursive Self-Improvement · 相关方法 | ok | 300 | 230 | 131 |
+| Hugging Face Blog | ok | 932 | 6 | 6 |
+| NVIDIA Developer Blog | ok | 100 | 0 | 0 |
+| NVIDIA Blog | ok | 18 | 0 | 0 |
 | Lilian Weng · Lil’Log | ok | 53 | 0 | 0 |
-| Preprints.org · Crossref 论文检索 | ok | 200 | 22 | 18 |
+| Preprints.org · Crossref 论文检索 | ok | 300 | 30 | 24 |
 
-直接相关 302 篇；相关方法 164 篇；其中博客 8 篇。
+直接相关 296 篇；相关方法 149 篇；其中博客 6 篇。
 
 ## 已知文章覆盖检查
-- 已收集：[The Last AI Built by Humans](https://arxiv.org/abs/2609.11873)
+- 遗漏：[The Last AI Built by Humans](https://arxiv.org/abs/2609.11873)
 - 已收集：[Recursive Self-Improvement in AI: A Survey](https://www.preprints.org/manuscript/202609.2680)
 
 ## 覆盖限制
 - arXiv · Recursive Self-Improvement：达到检索条数上限。
 - arXiv · Recursive Self-Improvement · 相关方法：达到检索条数上限。
-- [SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization](https://arxiv.org/abs/2611.08483v1) — 2026-11-05 / related / 命中：alphaevolve
-- [Discovering Learning Rules that Shape Others](https://arxiv.org/abs/2611.08335v1) — 2026-11-05 / related / 命中：self play, meta learning
-- [Learning the Task or Learning the Verifier? Rethinking Criteria Exposure in Embodied Self-Improvement](https://arxiv.org/abs/2611.08318v1) — 2026-11-05 / direct / 命中：self improving agent, self improvement
-- [Simple Meta-Learning for HPO and CASH Using Performance Representations](https://arxiv.org/abs/2611.07659v1) — 2026-11-05 / related / 命中：meta learning
-- [Beneath the Surface: What We Overlook When We Talk About Agent Evolution](https://arxiv.org/abs/2611.07624v1) — 2026-11-05 / direct / 命中：recursive self improvement, self improvement, agent evolution, agent harness
-- [Recursive Self-Improvement for Long-Horizon Role-Playing Dialogue](https://arxiv.org/abs/2611.07469v1) — 2026-11-05 / direct / 命中：recursive self improvement, self improvement
-- [The Last Mile to the Real World: Agent-Native Primitives as Reusable Building Blocks for Solving Real-World Tasks](https://arxiv.org/abs/2611.07461v1) — 2026-11-05 / related / 命中：harness engineering
-- [Test-Time Self-Play: Scaling without a Verifier](https://arxiv.org/abs/2611.07367v1) — 2026-11-05 / related / 命中：self play
-- [WeightLoop: Weight-Space Programming with Experimental Feedback](https://arxiv.org/abs/2611.07319v1) — 2026-11-05 / direct / 命中：recursive self improvement, self improvement
-- [Where the Loop Meets the Budget: Analyzing On-Device Recursive Self-Improvement](https://www.preprints.org/manuscript/202610.0582/v2) — 2026-11-05 / direct / 命中：recursive self improvement, self improvement
-- [Adapting the Process of Adaptation: Darwinian, Lamarckian, and Agent-Directed Evolution in AI](https://arxiv.org/abs/2611.07048v1) — 2026-11-04 / direct / 命中：recursive self improvement, self improvement
-- [LowRAM: Low-Rank Keys and Amortised Values for Composable KV Cache Compression at Test-Time](https://arxiv.org/abs/2611.07025v1) — 2026-11-04 / related / 命中：meta learning
-- [Reinforcement Learning Enables Scaling Generalist Robot Policy Improvement](https://arxiv.org/abs/2611.06905v1) — 2026-11-04 / related / 命中：self improvement
-- [CompressionBench: How can your coding agents compress LLMs?](https://arxiv.org/abs/2611.06858v1) — 2026-11-04 / direct / 命中：recursive self improvement, self improvement
-- [LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis](https://arxiv.org/abs/2611.06856v1) — 2026-11-04 / related / 命中：agent harness
+- Hugging Face Blog： 55 篇正文待后续补抓。
+- [Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups](https://arxiv.org/abs/2612.15369v1) — 2026-12-09 / direct / 命中：recursive self improvement, self improvement
+- [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352v1) — 2026-12-09 / related / 命中：self improvement
+- [C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis](https://arxiv.org/abs/2612.15338v1) — 2026-12-09 / related / 命中：self play, self evolution
+- [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) — 2026-12-09 / related / 命中：agent harness
+- [HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2612.15249v1) — 2026-12-09 / direct / 命中：recursive self improvement, self improvement
+- [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](https://arxiv.org/abs/2612.15230v1) — 2026-12-09 / direct / 命中：recursive self improvement, self improvement
+- [Recursive Self-Improvement of Large Language Models: A Meta-Analysis](https://arxiv.org/abs/2612.14864v1) — 2026-12-09 / direct / 命中：recursive self improvement, self improvement
+- [Preserving Task Principles in Recursive Self-Play](https://arxiv.org/abs/2612.14114v1) — 2026-12-09 / direct / 命中：recursive self improvement, self improvement, self play
+- [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](https://arxiv.org/abs/2612.14007v1) — 2026-12-08 / related / 命中：self improvement
+- [Choosing the Second Check: Provenance-Guided Verification for AI Agents](https://arxiv.org/abs/2612.13974v1) — 2026-12-08 / related / 命中：agent harness
+- [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://arxiv.org/abs/2612.13684v1) — 2026-12-08 / related / 命中：agent harness
+- [Reference-Free Skill-Based Self-Evolution for Professional Work](https://arxiv.org/abs/2612.13587v1) — 2026-12-08 / related / 命中：self evolution
+- [MiniMax Code: Harness Engineering for Agent Efficiency](https://arxiv.org/abs/2612.13801v1) — 2026-12-08 / related / 命中：harness engineering
+- [The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself](https://arxiv.org/abs/2612.13350v2) — 2026-12-08 / direct / 命中：recursive self improvement, self improvement
+- [When Does Evaluation-Policy Self-Rewriting Pay Off? Scheduling Dominance, Structural-Prior Erosion, and Guarded Code Adaptation](https://arxiv.org/abs/2612.13251v1) — 2026-12-08 / direct / 命中：self improving agent
 
 博客仅覆盖 RSS 保留的文章；没有命中不意味着该网站没有相关历史文章。分数表示词语相关性，不表示论文质量。
