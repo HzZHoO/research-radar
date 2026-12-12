@@ -10,15 +10,15 @@
   "scheduleTimes": [
     "15:40"
   ],
-  "generatedAt": "2026-12-10T07:54:31.634Z",
+  "generatedAt": "2026-12-12T08:00:07.271Z",
   "historyDays": 120,
   "counts": {
-    "fetched": 2003,
-    "selected": 445,
-    "direct": 296,
-    "related": 149,
-    "blogs": 6,
-    "new": 445
+    "fetched": 2008,
+    "selected": 454,
+    "direct": 300,
+    "related": 154,
+    "blogs": 7,
+    "new": 8
   },
   "coverageChecks": [
     {
@@ -55,9 +55,9 @@
       "enrichmentPending": 0,
       "pagesFetched": 3,
       "coverageCapped": true,
-      "earliest": "2026-10-06T13:25:55.000Z",
-      "latest": "2026-12-09T17:46:54.000Z",
-      "retained": 284
+      "earliest": "2026-10-06T18:52:00.000Z",
+      "latest": "2026-12-10T18:59:30.000Z",
+      "retained": 287
     },
     {
       "id": "arxiv-rsi-related",
@@ -71,16 +71,16 @@
       "effectiveUrl": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL%29+AND+%28all%3A%22self+improvement%22+OR+all%3A%22self+modification%22+OR+all%3A%22self+training%22+OR+all%3A%22self+reward%22+OR+all%3A%22self+play%22+OR+all%3A%22meta+learning%22+OR+all%3A%22agent+evolution%22+OR+all%3A%22harness+engineering%22+OR+all%3A%22agent+harness%22+OR+all%3A%22automated+ai+research%22+OR+all%3A%22automated+machine+learning%22+OR+all%3A%22automated+scientific+discovery%22+OR+all%3A%22alphaevolve%22+OR+all%3A%22funsearch%22+OR+all%3A%22self+adaptation%22+OR+all%3A%22self+evolution%22%29&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
       "fetched": 300,
       "inWindow": 300,
-      "matched": 230,
+      "matched": 227,
       "undated": 0,
       "enriched": 0,
       "enrichmentFailed": 0,
       "enrichmentPending": 0,
       "pagesFetched": 3,
       "coverageCapped": true,
-      "earliest": "2026-11-17T14:19:18.000Z",
-      "latest": "2026-12-09T17:46:54.000Z",
-      "retained": 131
+      "earliest": "2026-11-18T00:15:38.000Z",
+      "latest": "2026-12-10T18:59:30.000Z",
+      "retained": 135
     },
     {
       "id": "huggingface",
@@ -93,18 +93,18 @@
       "status": "ok",
       "warning": null,
       "effectiveUrl": "https://huggingface.co/blog/feed.xml",
-      "fetched": 932,
-      "inWindow": 95,
-      "matched": 6,
+      "fetched": 937,
+      "inWindow": 96,
+      "matched": 7,
       "undated": 0,
-      "enriched": 40,
+      "enriched": 76,
       "enrichmentFailed": 0,
-      "enrichmentPending": 55,
+      "enrichmentPending": 20,
       "pagesFetched": 1,
       "coverageCapped": false,
       "earliest": "2020-02-14T00:00:00.000Z",
-      "latest": "2026-12-09T19:14:53.000Z",
-      "retained": 6
+      "latest": "2026-12-11T00:00:00.000Z",
+      "retained": 7
     },
     {
       "id": "nvidia-dev",
@@ -124,8 +124,8 @@
       "enrichmentPending": 0,
       "pagesFetched": 1,
       "coverageCapped": false,
-      "earliest": "2026-10-06T15:00:00.000Z",
-      "latest": "2026-12-09T18:09:51.000Z",
+      "earliest": "2026-10-06T19:58:03.000Z",
+      "latest": "2026-12-11T22:35:56.000Z",
       "retained": 0
     },
     {
@@ -146,8 +146,8 @@
       "enrichmentPending": 0,
       "pagesFetched": 1,
       "coverageCapped": false,
-      "earliest": "2026-12-01T10:00:08.000Z",
-      "latest": "2026-12-08T16:12:03.000Z",
+      "earliest": "2026-12-01T10:00:26.000Z",
+      "latest": "2026-12-10T17:00:35.000Z",
       "retained": 0
     },
     {
@@ -183,21 +183,277 @@
       "warning": null,
       "effectiveUrl": "https://api.crossref.org/works?filter=prefix:10.20944&query.title=recursive%20self%20improvement&rows=100&sort=published&order=desc",
       "fetched": 300,
-      "inWindow": 226,
+      "inWindow": 224,
       "matched": 30,
       "undated": 0,
       "enriched": 0,
       "enrichmentFailed": 0,
       "enrichmentPending": 0,
-      "totalAvailable": 1995,
+      "totalAvailable": 2003,
       "pagesFetched": 3,
       "coverageCapped": false,
-      "earliest": "2026-06-08T00:00:00.000Z",
-      "latest": "2026-12-09T00:00:00.000Z",
-      "retained": 24
+      "earliest": "2026-06-19T00:00:00.000Z",
+      "latest": "2026-12-11T00:00:00.000Z",
+      "retained": 25
     }
   ],
   "articles": [
+    {
+      "id": "preprints:202612.1277",
+      "title": "RI Is Not RSI: Why Self-Improving Systems Require a Baseline",
+      "link": "https://www.preprints.org/manuscript/202612.1277/v1",
+      "publishedOn": "2026-12-11T00:00:00.000Z",
+      "updatedOn": "2026-12-11T00:00:00Z",
+      "description": "Systems can improve over repeated rounds without improving the mechanism that proposes their changes. Here, we distinguish recursive improvement (RI) from recursive self-improvement (RSI), in which an adopted proposer makes subsequent modifications, and define a protected baseline for matched comparisons. Our literature review of 653 records identifies 28 systems with RSI structure; only one of 11 improver comparisons meets five evaluation requirements. Three SAT-refutation pilots then separate reported progress from utility credited by an independent proof checker. We find that certification rejects a planted shortcut but does not ensure transfer, whereas a fixed language-model loop raises held-out certified utility from 0.29 to 0.79 in two runs, establishing substantial RI. Self-rewriting produces proposing bundles that outperform the seed in 7 of 20 lineages, including 5 of 14 in a pre-specified confirmation. Protected selection yields a +0.075 advantage, but a records-based decomposition attributes most selected benefit to zero-call retained programs; the additional search component and mean lineage advantage remain inconclusive. Stronger-model guidance is not separated from re",
+      "author": "Sarah Anthony, Aneesh Durai, Connor White, Leandro Z. Agudelo",
+      "sourceId": "preprints-crossref",
+      "sourceName": "Preprints.org · Crossref 论文检索",
+      "type": "paper",
+      "classifications": [
+        {
+          "id": "rsi",
+          "name": "Recursive Self-Improvement",
+          "tier": "direct",
+          "score": 13,
+          "matches": [
+            "recursive self improvement",
+            "self improvement"
+          ]
+        }
+      ],
+      "topicIds": [
+        "rsi"
+      ],
+      "topicNames": [
+        "Recursive Self-Improvement"
+      ],
+      "tier": "direct",
+      "score": 13,
+      "matches": [
+        "recursive self improvement",
+        "self improvement"
+      ],
+      "firstSeen": "2026-12-12T08:00:07.271Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
+      "imageUrl": null,
+      "wordCount": null,
+      "fresh": true,
+      "recipeSignals": []
+    },
+    {
+      "id": "arxiv:2612.17333",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "link": "https://arxiv.org/abs/2612.17333v1",
+      "publishedOn": "2026-12-10T18:59:30.000Z",
+      "updatedOn": "2026-12-10T18:59:30Z",
+      "description": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&D cycle of frontier models. For instance, in the ``full-loop'' setting, we take 5 of the 29 tasks, on pre-training, mid-training, SFT, RL and RLHF, and evaluate an agent in building an LLM from scratch. We complement each open-ended task with a frontier bar: a level of performance, set by human experts, that an agent must reach to solve the task. We find our benchmark extremely difficult for current models: across 8 frontier models, the best can reach the bar at a ",
+      "author": "Jiacheng Zhu",
+      "sourceId": "arxiv-rsi-direct",
+      "sourceName": "arXiv · Recursive Self-Improvement",
+      "type": "paper",
+      "classifications": [
+        {
+          "id": "rsi",
+          "name": "Recursive Self-Improvement",
+          "tier": "direct",
+          "score": 13,
+          "matches": [
+            "recursive self improvement",
+            "self improvement"
+          ]
+        }
+      ],
+      "topicIds": [
+        "rsi"
+      ],
+      "topicNames": [
+        "Recursive Self-Improvement"
+      ],
+      "tier": "direct",
+      "score": 13,
+      "matches": [
+        "recursive self improvement",
+        "self improvement"
+      ],
+      "firstSeen": "2026-12-12T08:00:07.271Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
+      "imageUrl": null,
+      "wordCount": null,
+      "fresh": true,
+      "recipeSignals": []
+    },
+    {
+      "id": "arxiv:2612.17067",
+      "title": "Consensus-Gated Lateral Prompting for Mathematical Discovery",
+      "link": "https://arxiv.org/abs/2612.17067v1",
+      "publishedOn": "2026-12-10T16:43:56.000Z",
+      "updatedOn": "2026-12-10T16:43:56Z",
+      "description": "Frontier LLMs can execute deep mathematical reasoning, yet routinely become trapped in familiar \"idea basins.\" We present Consensus-Gated Lateral Prompting (CG-Lateral), a reproducible black-box multi-agent protocol separating two complementary layers: (i) verification-disciplined orchestration combining parallel waves, counterexample-only auditing, hard answer quarantine vs. conditional framing tabu memory, and--for open conjectures--a cumulative certified ledger with parallel cross-family dual auditing; and (ii) stall-gated de Bono Provocation Operations (PO). Deployed on publicly available frontier Google Gemini, Anthropic Claude, and OpenAI GPT models (as of Dec. 6, 2026) across instances from AlphaEvolve, FrontierMath, geometric covering catalogues, and classical conjectures, the open-research protocol yielded a curated existence case series of 28 Zenodo preprints (13 closed, 15 proved subcases; median active wall-clock 3.8 h; author-logged PO attribution on 10/28). Every archive carries a Lean 4 kernel check (27 zero-dependency Pure Lean 4.36.0; 7 pure + 1 Mathlib/native_decide full statements, 18 finite/algebraic certificate cores, 2 axiomatic interfaces with external DRAT c",
+      "author": "Matteo Fischetti",
+      "sourceId": "arxiv-rsi-related",
+      "sourceName": "arXiv · Recursive Self-Improvement · 相关方法",
+      "type": "paper",
+      "classifications": [
+        {
+          "id": "rsi",
+          "name": "Recursive Self-Improvement",
+          "tier": "related",
+          "score": 5,
+          "matches": [
+            "alphaevolve"
+          ]
+        }
+      ],
+      "topicIds": [
+        "rsi"
+      ],
+      "topicNames": [
+        "Recursive Self-Improvement"
+      ],
+      "tier": "related",
+      "score": 5,
+      "matches": [
+        "alphaevolve"
+      ],
+      "firstSeen": "2026-12-12T08:00:07.271Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
+      "imageUrl": null,
+      "wordCount": null,
+      "fresh": true,
+      "recipeSignals": [
+        {
+          "id": "params",
+          "label": "参数／配置线索"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.16674",
+      "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
+      "link": "https://arxiv.org/abs/2612.16674v1",
+      "publishedOn": "2026-12-10T12:46:28.000Z",
+      "updatedOn": "2026-12-10T12:46:28Z",
+      "description": "Recursive Self-Improvement (RSI) seeks agents that rewrite their own code so that task gains strengthen future self-improvement. Standard evaluations track final task accuracy alone, leaving open whether an improved agent becomes better at improving itself. Auditing HyperAgents (DGM-H) on IMO-GradingBench under same-start controls exposes an asymmetric two-channel failure: the evolved meta-agent raises targeting (93.3% vs. 29.2%) and newly solved items (16.3% vs. 10.5%, p < 0.0001), yet leaves collateral regressions uncontrolled (17.8% vs. 20.1%, above the 13.0% self-noise), causing negative held-out net change. We introduce ErrorBook-RSI, which compiles parent-candidate differences into a two-ledger Error Book separating regressions to fix from gains to keep, runs one surgical repair, and applies a noise-calibrated gate. At the task level (EB-Task), it beats greedy selection on IMO-GradingBench (8 wins, 2 ties, 0 losses; +3.6 pp, p = 0.0039) and cuts regressions by 4.0 pp across three Peer Review generations (p = 0.0039), reaching 64.1% and 77.5% blind accuracy on $M_T$. Applied recursively to evolve domain-agnostic improvers (EB-Meta) solely on Peer Review under a locked budget, ",
+      "author": "Yizhuo Li",
+      "sourceId": "arxiv-rsi-direct",
+      "sourceName": "arXiv · Recursive Self-Improvement",
+      "type": "paper",
+      "classifications": [
+        {
+          "id": "rsi",
+          "name": "Recursive Self-Improvement",
+          "tier": "direct",
+          "score": 19,
+          "matches": [
+            "recursive self improvement",
+            "self improvement"
+          ]
+        }
+      ],
+      "topicIds": [
+        "rsi"
+      ],
+      "topicNames": [
+        "Recursive Self-Improvement"
+      ],
+      "tier": "direct",
+      "score": 19,
+      "matches": [
+        "recursive self improvement",
+        "self improvement"
+      ],
+      "firstSeen": "2026-12-12T08:00:07.271Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
+      "imageUrl": null,
+      "wordCount": null,
+      "fresh": true,
+      "recipeSignals": [
+        {
+          "id": "code",
+          "label": "代码／开源线索"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.16328",
+      "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+      "link": "https://arxiv.org/abs/2612.16328v1",
+      "publishedOn": "2026-12-10T08:21:01.000Z",
+      "updatedOn": "2026-12-10T08:21:01Z",
+      "description": "Continual self-improvement requires agents to use accumulated experience on subsequent tasks, yet failures may arise from limited executor capability or from inadequate planning, tool use, and execution control in the harness. We introduce HarnessWeaver, a two-timescale framework for continual self-improvement through task-conditioned model routing and harness composition without training model parameters. At task time, the Weaver uses accumulated evidence to select an executor and compatible components from a typed Living Pool. Between rounds, it proposes model, harness, or joint revisions according to failure mechanisms and uses execution-based validation to admit persistent updates. On ALFWorld and Omni-MATH, pre-adaptation references distinguish first-encounter transfer to new batches from within-batch evolution on repeated tasks. HarnessWeaver raises the equal-weight macro-average first-encounter success from 31.5% for the pre-adaptation reference to 56.8% (+25.3 points), outperforming ACE with the default 9B executor (39.1%) by 17.7 points. In protocol-matched single-surface controls across both benchmarks, Full outperforms both Harness-only and Model-only on first-encounter ",
+      "author": "Xiaoqian Zhang",
+      "sourceId": "arxiv-rsi-related",
+      "sourceName": "arXiv · Recursive Self-Improvement · 相关方法",
+      "type": "paper",
+      "classifications": [
+        {
+          "id": "rsi",
+          "name": "Recursive Self-Improvement",
+          "tier": "related",
+          "score": 7,
+          "matches": [
+            "self improvement"
+          ]
+        }
+      ],
+      "topicIds": [
+        "rsi"
+      ],
+      "topicNames": [
+        "Recursive Self-Improvement"
+      ],
+      "tier": "related",
+      "score": 7,
+      "matches": [
+        "self improvement"
+      ],
+      "firstSeen": "2026-12-12T08:00:07.271Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
+      "imageUrl": null,
+      "wordCount": null,
+      "fresh": true,
+      "recipeSignals": []
+    },
+    {
+      "id": "arxiv:2612.15785",
+      "title": "Running a Lap Until LLMs Output the Same Word: Language Models Converge Faster and More Directly Than Humans in As One",
+      "link": "https://arxiv.org/abs/2612.15785v1",
+      "publishedOn": "2026-12-09T21:06:16.000Z",
+      "updatedOn": "2026-12-09T21:06:16Z",
+      "description": "We ask whether language models live in the same semantic world as humans, a question As One makes observable, since two players must converge on the same word with no direct communication. We had three large language models, Sol, DeepSeek, and GLM-5.3, play against copies of themselves and against each other, in free-choice games and on the 83 nonidentical starting pairs from the Cazalets human baseline, and we measured convergence in rounds and directness with path efficiency in MiniLM, Word2Vec, and GloVe. Model pairs matched in nearly every game and in two to three rounds where humans took about eight, with cross-play slower than self-play but still faster than humans. Paired by starting pair, model trajectories were more efficient than human trajectories in 26 of 27 population-by-embedding comparisons. The results support the Platonic Representation Hypothesis as a behavioral finding and leave the causal mechanism open for a player trained with the Joint Embedding Predictive Architecture (JEPA) objective.",
+      "author": "Cheng Arn David Goh",
+      "sourceId": "arxiv-rsi-related",
+      "sourceName": "arXiv · Recursive Self-Improvement · 相关方法",
+      "type": "paper",
+      "classifications": [
+        {
+          "id": "rsi",
+          "name": "Recursive Self-Improvement",
+          "tier": "related",
+          "score": 5,
+          "matches": [
+            "self play"
+          ]
+        }
+      ],
+      "topicIds": [
+        "rsi"
+      ],
+      "topicNames": [
+        "Recursive Self-Improvement"
+      ],
+      "tier": "related",
+      "score": 5,
+      "matches": [
+        "self play"
+      ],
+      "firstSeen": "2026-12-12T08:00:07.271Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
+      "imageUrl": null,
+      "wordCount": null,
+      "fresh": true,
+      "recipeSignals": []
+    },
     {
       "id": "arxiv:2612.15369",
       "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
@@ -234,10 +490,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -274,10 +530,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -316,10 +572,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -356,10 +612,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -403,10 +659,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -445,10 +701,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -487,10 +743,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -531,10 +787,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -571,10 +827,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -611,10 +867,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -651,10 +907,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -700,10 +956,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -740,10 +996,10 @@
         "harness engineering"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -787,10 +1043,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -827,10 +1083,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -867,10 +1123,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -909,10 +1165,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -949,10 +1205,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -996,10 +1252,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -1041,10 +1297,10 @@
         "alphaevolve"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -1081,10 +1337,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -1121,10 +1377,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -1172,10 +1428,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -1212,10 +1468,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -1257,10 +1513,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -1297,10 +1553,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -1337,10 +1593,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -1386,10 +1642,10 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -1426,10 +1682,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -1473,11 +1729,60 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
+      "imageUrl": null,
+      "wordCount": null,
+      "fresh": false,
+      "recipeSignals": []
+    },
+    {
+      "id": "arxiv:2612.11426",
+      "title": "Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration",
+      "link": "https://arxiv.org/abs/2612.11426v2",
+      "publishedOn": "2026-12-07T16:32:40.000Z",
+      "updatedOn": "2026-12-10T00:42:09Z",
+      "description": "Large Language Model (LLM)-based agents face persistent limitations on complex, long-horizon tasks, including bounded context windows, narrow reasoning trajectories, and limited self-correction. Multi-agent systems address these limitations through collaborative intelligence, defined as the system-level capability to solve complex tasks via specialized roles, parallel exploration, and cross-verification. This paper presents a systematic review of collaborative intelligence in LLM-based multi-agent systems, providing a comprehensive overview of its foundations, key mechanisms, and future directions. Specifically, we first introduce the fundamental concepts of individual intelligence, multi-agent systems, and collaborative intelligence, establishing the basis for understanding multi-agent collaboration. We then examine three interconnected aspects of collaborative intelligence: (i) Collaborative Organization, which examines how agents are organized through system architectures, collaborative patterns, and interaction modes; (ii) Runtime Coordination, which investigates how collaboration is executed through organization selection, inter-agent communication, and runtime state managemen",
+      "author": "Yuanyu Fu",
+      "sourceId": "arxiv-rsi-related",
+      "sourceName": "arXiv · Recursive Self-Improvement · 相关方法",
+      "type": "paper",
+      "classifications": [
+        {
+          "id": "rsi",
+          "name": "Recursive Self-Improvement",
+          "tier": "related",
+          "score": 5,
+          "matches": [
+            "self improvement"
+          ]
+        }
+      ],
+      "topicIds": [
+        "rsi"
+      ],
+      "topicNames": [
+        "Recursive Self-Improvement"
+      ],
+      "tier": "related",
+      "score": 5,
+      "matches": [
+        "self improvement"
+      ],
+      "firstSeen": "2026-12-12T08:00:07.271Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
       "fresh": true,
-      "recipeSignals": []
+      "recipeSignals": [
+        {
+          "id": "code",
+          "label": "代码／开源线索"
+        },
+        {
+          "id": "thinking",
+          "label": "Thinking 数据线索"
+        }
+      ]
     },
     {
       "id": "arxiv:2612.11416",
@@ -1515,10 +1820,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -1557,10 +1862,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -1606,10 +1911,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -1651,10 +1956,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -1693,10 +1998,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -1738,10 +2043,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -1784,10 +2089,10 @@
         "self modification"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -1824,10 +2129,10 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -1869,10 +2174,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -1913,10 +2218,10 @@
         "self modification"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -1958,10 +2263,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -2005,10 +2310,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -2052,10 +2357,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "thinking",
@@ -2097,10 +2402,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -2142,10 +2447,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -2182,10 +2487,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -2229,10 +2534,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -2273,10 +2578,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -2315,10 +2620,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -2355,10 +2660,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -2395,10 +2700,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -2440,10 +2745,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -2482,10 +2787,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -2522,10 +2827,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -2562,10 +2867,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -2609,10 +2914,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -2651,10 +2956,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -2691,10 +2996,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -2736,10 +3041,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -2781,10 +3086,10 @@
         "self evolving llm"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -2825,10 +3130,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -2865,10 +3170,10 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -2914,10 +3219,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -2961,10 +3266,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3003,10 +3308,10 @@
         "funsearch"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -3052,10 +3357,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -3097,10 +3402,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3139,10 +3444,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3179,10 +3484,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -3230,10 +3535,10 @@
         "self modification"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3272,10 +3577,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -3319,10 +3624,10 @@
         "self modification"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3361,10 +3666,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3401,10 +3706,10 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3443,10 +3748,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3483,10 +3788,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3525,10 +3830,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3569,10 +3874,10 @@
         "funsearch"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -3614,10 +3919,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3656,10 +3961,10 @@
         "self modification"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3698,10 +4003,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3740,10 +4045,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -3787,10 +4092,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3827,10 +4132,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -3869,10 +4174,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -3920,10 +4225,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -3967,10 +4272,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -4012,10 +4317,10 @@
         "automated machine learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -4057,10 +4362,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -4106,10 +4411,10 @@
         "self adaptation"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -4151,10 +4456,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4193,10 +4498,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4233,10 +4538,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -4278,10 +4583,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4318,10 +4623,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4358,10 +4663,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4400,10 +4705,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4440,10 +4745,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4482,10 +4787,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -4527,10 +4832,10 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4567,10 +4872,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4607,10 +4912,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4647,10 +4952,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -4692,10 +4997,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4732,10 +5037,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -4783,10 +5088,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -4828,10 +5133,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -4873,10 +5178,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4913,10 +5218,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -4955,10 +5260,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -5002,10 +5307,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5042,10 +5347,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -5087,10 +5392,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5127,10 +5432,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5169,10 +5474,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5209,10 +5514,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -5262,10 +5567,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5302,10 +5607,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5344,10 +5649,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5384,10 +5689,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -5431,10 +5736,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -5484,10 +5789,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -5529,10 +5834,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5569,10 +5874,10 @@
         "funsearch"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -5614,10 +5919,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5654,10 +5959,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5696,10 +6001,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5738,10 +6043,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5780,10 +6085,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -5825,10 +6130,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5867,10 +6172,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5907,10 +6212,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -5947,10 +6252,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -5992,10 +6297,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -6037,10 +6342,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -6079,10 +6384,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -6126,10 +6431,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -6168,10 +6473,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -6208,10 +6513,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -6250,10 +6555,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -6295,10 +6600,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -6335,10 +6640,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -6386,10 +6691,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -6435,10 +6740,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -6484,10 +6789,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -6524,10 +6829,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -6564,10 +6869,10 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -6604,10 +6909,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -6651,10 +6956,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -6702,10 +7007,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -6744,10 +7049,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -6789,10 +7094,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -6829,10 +7134,10 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -6878,10 +7183,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -6920,10 +7225,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -6960,10 +7265,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7002,10 +7307,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7044,10 +7349,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -7091,10 +7396,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7133,10 +7438,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7173,10 +7478,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7213,10 +7518,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7255,10 +7560,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -7304,10 +7609,10 @@
         "funsearch"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7344,10 +7649,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7384,10 +7689,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7424,10 +7729,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7466,10 +7771,10 @@
         "automated machine learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7506,10 +7811,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -7555,10 +7860,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7595,10 +7900,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -7640,10 +7945,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -7687,10 +7992,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -7732,10 +8037,10 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -7777,10 +8082,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7817,10 +8122,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7857,10 +8162,10 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -7902,10 +8207,10 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -7942,10 +8247,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -7989,10 +8294,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -8034,10 +8339,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -8081,10 +8386,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8123,10 +8428,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8163,10 +8468,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8203,10 +8508,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8245,10 +8550,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8285,10 +8590,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8327,10 +8632,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8369,10 +8674,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8409,10 +8714,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8451,10 +8756,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -8496,10 +8801,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -8549,10 +8854,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8589,10 +8894,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -8636,10 +8941,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -8681,10 +8986,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8723,10 +9028,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8763,10 +9068,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8805,10 +9110,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8847,10 +9152,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8887,10 +9192,10 @@
         "self reward"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8929,10 +9234,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -8969,10 +9274,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -9014,10 +9319,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9060,10 +9365,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -9105,10 +9410,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9145,10 +9450,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -9190,10 +9495,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9232,10 +9537,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9274,10 +9579,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9316,10 +9621,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9356,10 +9661,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9396,14 +9701,63 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
           "label": "参数／配置线索"
+        },
+        {
+          "id": "data",
+          "label": "数据处理线索"
+        }
+      ]
+    },
+    {
+      "id": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+      "link": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "publishedOn": "2026-11-20T00:00:00.000Z",
+      "updatedOn": "2026-11-20T00:00:00.000Z",
+      "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science. Back to Articles Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost Published November 20, 2026 Update on GitHub Upvote 233 +227 Younes B ybelkada Follow ben burtenshaw burtenshaw Follow Nathan Habib SaylorTwift Follow Lysandre lysandre Follow Amine Dirhoussi aminediroHF Follow Adithya S K AdithyaSK Follow shaun smith evalstate Follow Sergio Paniego sergiopaniego Follow Joel Niklaus joelniklaus Follow Lewis Tunstall lewtun Follow TL;DR Table of Contents Training inside agent harnesses Generating custom RL tasks on Hugging Face Three sources Validation with openenv validate Difficulty check with the base model Testing the filters with short training runs The dataset AsyncGRPOTrainer for more efficient GRPO training Training setup Training infrastructure Final mixture safeagents in the loop Super-adapter: merging all adapters into one Adapter merging evaluation results Final results Training results Evaluation results Open question: What did the model really learn to do? Closing words and future directions Combining RL on a c",
+      "author": "",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face Blog",
+      "type": "blog",
+      "classifications": [
+        {
+          "id": "rsi",
+          "name": "Recursive Self-Improvement",
+          "tier": "related",
+          "score": 5,
+          "matches": [
+            "agent harness"
+          ]
+        }
+      ],
+      "topicIds": [
+        "rsi"
+      ],
+      "topicNames": [
+        "Recursive Self-Improvement"
+      ],
+      "tier": "related",
+      "score": 5,
+      "matches": [
+        "agent harness"
+      ],
+      "firstSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
+      "imageUrl": null,
+      "wordCount": null,
+      "fresh": false,
+      "recipeSignals": [
+        {
+          "id": "code",
+          "label": "代码／开源线索"
         },
         {
           "id": "data",
@@ -9445,10 +9799,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9485,10 +9839,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9529,10 +9883,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9569,10 +9923,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9611,10 +9965,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9653,10 +10007,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -9700,10 +10054,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -9745,10 +10099,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -9790,10 +10144,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9832,10 +10186,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9872,10 +10226,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9912,10 +10266,10 @@
         "automated scientific discovery"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -9957,10 +10311,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -9997,10 +10351,10 @@
         "harness engineering"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10037,10 +10391,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10077,10 +10431,10 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10119,10 +10473,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -10170,10 +10524,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -10217,10 +10571,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10257,10 +10611,10 @@
         "alphaevolve"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -10302,10 +10656,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10344,10 +10698,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -10389,10 +10743,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -10436,10 +10790,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10478,10 +10832,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10520,10 +10874,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10562,10 +10916,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10605,7 +10959,7 @@
       "lastSeen": "2026-12-10T07:54:31.634Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -10654,7 +11008,7 @@
       "lastSeen": "2026-12-10T07:54:31.634Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10693,10 +11047,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10733,10 +11087,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10776,7 +11130,7 @@
       "lastSeen": "2026-12-10T07:54:31.634Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10815,10 +11169,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -10863,7 +11217,7 @@
       "lastSeen": "2026-12-10T07:54:31.634Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10902,10 +11256,10 @@
         "agent evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10944,10 +11298,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -10986,10 +11340,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -11033,10 +11387,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -11086,10 +11440,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11128,10 +11482,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11170,10 +11524,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11212,10 +11566,10 @@
         "automated scientific discovery"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11252,10 +11606,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "thinking",
@@ -11299,10 +11653,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -11350,10 +11704,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -11397,10 +11751,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11439,10 +11793,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11479,10 +11833,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11521,10 +11875,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -11568,10 +11922,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11610,10 +11964,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -11657,10 +12011,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11697,10 +12051,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11743,10 +12097,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11783,10 +12137,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -11830,10 +12184,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11872,10 +12226,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11914,10 +12268,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -11956,10 +12310,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -12001,10 +12355,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12043,10 +12397,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12087,10 +12441,10 @@
         "harness engineering"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12129,10 +12483,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12171,10 +12525,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12213,10 +12567,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12255,10 +12609,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12299,10 +12653,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -12346,10 +12700,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -12393,10 +12747,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -12440,10 +12794,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -12489,10 +12843,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12531,10 +12885,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12573,10 +12927,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12615,10 +12969,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12657,10 +13011,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12703,10 +13057,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12745,10 +13099,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12787,10 +13141,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12829,10 +13183,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12871,10 +13225,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12913,10 +13267,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12955,10 +13309,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -12997,10 +13351,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13037,10 +13391,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -13084,10 +13438,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -13129,10 +13483,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13171,10 +13525,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -13218,10 +13572,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13258,10 +13612,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13300,10 +13654,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13342,10 +13696,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -13387,10 +13741,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -13434,7 +13788,47 @@
         "harness engineering"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
+      "imageUrl": null,
+      "wordCount": null,
+      "fresh": false,
+      "recipeSignals": []
+    },
+    {
+      "id": "arxiv:2611.00438",
+      "title": "Inference under Performativity: From Policy Feedback to Self-Evolving Systems",
+      "link": "https://arxiv.org/abs/2611.00438v2",
+      "publishedOn": "2026-10-30T22:45:28.000Z",
+      "updatedOn": "2026-12-10T04:01:14Z",
+      "description": "Performativity of predictions refers to the phenomenon in which prediction-informed decisions influence the very targets they aim to predict, a dynamic commonly observed in policy-making, the social sciences, and economics and, more recently, in self-evolving AI. In this paper, we develop an end-to-end framework for statistical inference under performativity. Our main contributions are twofold. First, we establish central limit theorems for repeated risk minimization and repeated gradient descent, enabling standard inferential tasks such as constructing confidence intervals and conducting hypothesis tests in performative settings. Second, we leverage these central limit theorems to study prediction-powered inference (PPI) under performativity. By combining labeled observations with predictions on additional unlabeled data, this approach can yield more precise estimates and tighter confidence regions for the model parameters or policies of interest. We validate the effectiveness of our framework through comprehensive experiments in synthetic, semi-synthetic educational, and self-evolving agent orchestration. In particular, we formalize a connection between performative prediction an",
+      "author": "Tianwei Gao",
+      "sourceId": "arxiv-rsi-direct",
+      "sourceName": "arXiv · Recursive Self-Improvement",
+      "type": "paper",
+      "classifications": [
+        {
+          "id": "rsi",
+          "name": "Recursive Self-Improvement",
+          "tier": "direct",
+          "score": 10,
+          "matches": [
+            "self evolving agent"
+          ]
+        }
+      ],
+      "topicIds": [
+        "rsi"
+      ],
+      "topicNames": [
+        "Recursive Self-Improvement"
+      ],
+      "tier": "direct",
+      "score": 10,
+      "matches": [
+        "self evolving agent"
+      ],
+      "firstSeen": "2026-12-12T08:00:07.271Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
       "fresh": true,
@@ -13474,10 +13868,10 @@
         "self evolving llm"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13518,10 +13912,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13558,10 +13952,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13598,10 +13992,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -13645,10 +14039,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13687,10 +14081,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13729,10 +14123,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13771,10 +14165,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -13816,10 +14210,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -13861,10 +14255,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -13908,10 +14302,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13950,10 +14344,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -13990,10 +14384,10 @@
         "self evolving llm"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14030,10 +14424,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -14075,10 +14469,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14115,10 +14509,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14155,10 +14549,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14197,10 +14591,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14239,10 +14633,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14281,10 +14675,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14323,10 +14717,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14367,10 +14761,10 @@
         "self modification"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -14414,10 +14808,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14456,10 +14850,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -14503,10 +14897,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14543,10 +14937,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "thinking",
@@ -14590,10 +14984,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14630,10 +15024,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14672,10 +15066,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -14723,10 +15117,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -14770,10 +15164,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -14817,10 +15211,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14857,10 +15251,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14897,10 +15291,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14949,10 +15343,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -14991,10 +15385,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -15035,10 +15429,10 @@
         "agent evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "thinking",
@@ -15082,10 +15476,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -15124,10 +15518,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -15168,10 +15562,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -15213,10 +15607,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -15260,10 +15654,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -15302,10 +15696,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -15351,10 +15745,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -15393,10 +15787,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -15442,10 +15836,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -15484,10 +15878,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -15533,10 +15927,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -15573,10 +15967,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -15613,10 +16007,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -15660,10 +16054,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -15702,10 +16096,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -15749,10 +16143,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -15796,10 +16190,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -15843,10 +16237,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -15892,10 +16286,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -15934,10 +16328,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -15976,10 +16370,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16018,10 +16412,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16058,10 +16452,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16100,10 +16494,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16142,10 +16536,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16186,10 +16580,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16228,10 +16622,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -16273,10 +16667,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -16320,10 +16714,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16360,10 +16754,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16402,10 +16796,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16444,10 +16838,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16488,10 +16882,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -16539,10 +16933,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -16586,10 +16980,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16628,10 +17022,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -16681,10 +17075,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16723,10 +17117,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -16780,10 +17174,10 @@
         "self play"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16820,10 +17214,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -16865,10 +17259,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -16912,10 +17306,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -16954,10 +17348,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -17001,10 +17395,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17043,10 +17437,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -17090,10 +17484,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17130,10 +17524,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17172,10 +17566,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17214,10 +17608,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -17269,10 +17663,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -17320,10 +17714,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -17369,10 +17763,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -17414,10 +17808,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -17465,10 +17859,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17507,10 +17901,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17549,10 +17943,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17591,10 +17985,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17633,10 +18027,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17673,10 +18067,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17717,10 +18111,10 @@
         "self training"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17757,10 +18151,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -17804,10 +18198,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -17849,10 +18243,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17895,10 +18289,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -17940,10 +18334,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -17982,10 +18376,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -18026,10 +18420,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -18071,10 +18465,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -18118,10 +18512,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -18165,10 +18559,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -18207,10 +18601,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -18249,10 +18643,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -18291,10 +18685,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -18338,10 +18732,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -18382,10 +18776,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -18431,10 +18825,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -18471,10 +18865,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -18524,10 +18918,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -18566,10 +18960,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -18613,10 +19007,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -18660,10 +19054,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -18702,10 +19096,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -18744,10 +19138,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -18784,10 +19178,10 @@
         "self improving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -18826,10 +19220,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -18873,10 +19267,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -18918,10 +19312,10 @@
         "self evolving agent"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -18960,10 +19354,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -19004,10 +19398,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -19046,10 +19440,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -19088,10 +19482,10 @@
         "agent evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -19133,7 +19527,7 @@
       "lastSeen": "2026-12-10T07:54:31.634Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -19177,7 +19571,7 @@
       "lastSeen": "2026-12-10T07:54:31.634Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -19217,7 +19611,7 @@
       "lastSeen": "2026-12-10T07:54:31.634Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -19265,10 +19659,10 @@
         "meta learning"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -19309,10 +19703,10 @@
         "self modification"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -19349,10 +19743,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "params",
@@ -19398,10 +19792,10 @@
         "self evolution"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -19440,10 +19834,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "data",
@@ -19487,10 +19881,10 @@
         "self improvement"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": []
     },
     {
@@ -19527,10 +19921,10 @@
         "agent harness"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
@@ -19588,10 +19982,10 @@
         "self modification"
       ],
       "firstSeen": "2026-12-10T07:54:31.634Z",
-      "lastSeen": "2026-12-10T07:54:31.634Z",
+      "lastSeen": "2026-12-12T08:00:07.271Z",
       "imageUrl": null,
       "wordCount": null,
-      "fresh": true,
+      "fresh": false,
       "recipeSignals": [
         {
           "id": "code",
